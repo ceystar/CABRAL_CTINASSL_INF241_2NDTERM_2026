@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Sumbong | My Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <main class="dashboard-container">
+
+    <header class="dashboard-header">
+      <h1>e-Sumbong Mo</h1>
+      <a href="home.html">Back to Home</a>
+    </header>
+
+    <!-- REPORT OVERVIEW -->
+    <section class="dashboard-overview">
+      <h2>My Report Overview</h2>
+      <p>Track the progress of your submitted reports.</p>
+
+      <div class="dashboard-stats">
+        <article class="dashboard-stat">
+          <h3>Total Reports</h3>
+          <p id="totalReports">0</p>
+        </article>
+
+        <article class="dashboard-stat">
+          <h3>Pending</h3>
+          <p id="pendingReports">0</p>
+        </article>
+
+        <article class="dashboard-stat">
+          <h3>Reviewing</h3>
+          <p id="reviewingReports">0</p>
+        </article>
+
+        <article class="dashboard-stat">
+          <h3>Resolved</h3>
+          <p id="resolvedReports">0</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="dashboard-profile">
+      <h2>My Profile</h2>
+      <p>Manage your account information.</p>
+
+      <form id="profileForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" readonly>
+
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your full name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <button type="submit" id="saveBtn">Save Changes</button>
+        <p id="profileMessage"></p>
+      </form>
+    </section>
+
+    <!-- MY REPORTS -->
+    <section class="dashboard-reports">
+      <h2>My Submitted Reports</h2>
+      <p>View the reports you have submitted.</p>
+
+      <div id="myReports">
+        <p>Loading your reports...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

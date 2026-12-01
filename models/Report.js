@@ -4,6 +4,7 @@ const CATEGORIES = ["Road Problems", "Flooding / Drainage", "Streetlight Outage"
 const STATUSES = ["Pending", "Reviewing", "Resolved"];
 
 const reportSchema = new mongoose.Schema({
+  username: { type: String, required: true, index: true },
   ref: { type: String, required: true, unique: true },
   id: { type: String, required: true },
   name: { type: String, required: true },

@@ -225,3 +225,33 @@ h3{font-size:19px;font-weight:700}
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+
+#menu a[href="dashboard.html"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background: var(--cornflower);
+  color: white;
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#menu a[href="dashboard.html"]:hover {
+  background: var(--denim);
+  transform: translateY(-1px);
+}
+
+#menu a[href="dashboard.html"]::after {
+  content: "→";
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+#menu a[href="dashboard.html"]:hover::after {
+  transform: translateX(4px);
+}

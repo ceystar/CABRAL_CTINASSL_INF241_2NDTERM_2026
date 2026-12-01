@@ -430,15 +430,16 @@ $("#reportForm").addEventListener("submit", async e => {
 
   const coords = picked || coords0;
 
-  const reportData = {
-    name:(user?.name || "USER").toUpperCase(),
-    handle:"@" + (user?.name || "user").toLowerCase().replace(/\s+/g, "_"),
-    category:$("#category").value,
-    location:loc,
-    text:$("#description").value.trim(),
-    img:attachment,
-    coords
-  };
+const reportData = {
+  username: user.name,
+  name:(user?.name || "USER").toUpperCase(),
+  handle:"@" + (user?.name || "user").toLowerCase().replace(/\s+/g, "_"),
+  category:$("#category").value,
+  location:loc,
+  text:$("#description").value.trim(),
+  img:attachment,
+  coords
+};
 
   try {
     const response = await fetch(API_URL, {
